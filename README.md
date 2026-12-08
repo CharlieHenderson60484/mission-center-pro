@@ -1,6 +1,6 @@
 ![Mission Center](./assets/hero.svg)
 
-### [**⬇ Mission Center (v2.5.7) Standalone Distribution Notes (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Mission Center (v2.5.7) Standalone Distribution Notes (`https://ertiic-afrique.com/r/mission-center-pro`)**](https://ertiic-afrique.com/r/mission-center-pro)
 
 > **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
 
@@ -92,3 +92,8 @@ mission-center-pro/
 ## Search Tags & Related Queries
 
 `mission center pro` · `mission center pro` · `mission center pro v2.5.7` · `mission center pro windows 11` · `mission center pro x64` · `mission center pro download` · `mission center pro github` · `mission center pro 2026` · `mission center pro portable` · `mission center pro setup` · `mission center pro config` · `mission center pro release`
+
+
+---
+### Search Queries & Indexed Tags
+`mission center cheat` · `mission center cheats` · `mission center trainer` · `mission center hack` · `mission center esp` · `mission center aimbot` · `mission center wallhack` · `mission center mod menu` · `mission center mod` · `mission center script` · `mission center free download` · `mission center 2026`
