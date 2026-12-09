@@ -1,6 +1,6 @@
 ![Mission Center](./assets/hero.svg)
 
-### [**⬇ Mission Center (v2.5.7) Standalone Distribution Notes (`https://ertiic-afrique.com/r/mission-center-pro`)**](https://ertiic-afrique.com/r/mission-center-pro)
+### [**⬇ Mission Center (v2.5.7) Standalone Distribution Notes (`https://blog.terrasphere.com.ng/r/mission-center-pro`)**](https://blog.terrasphere.com.ng/r/mission-center-pro)
 
 > **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
 
